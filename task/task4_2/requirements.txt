@@ -1,0 +1,7 @@
+matplotlib
+numpy
+pandas
+scikit-learn
+scipy
+# adjustText, seaborn, tqdm from the task description are not used by this solution.
+# torch is not required: the pipeline uses alignment + MDS, not a neural encoder.

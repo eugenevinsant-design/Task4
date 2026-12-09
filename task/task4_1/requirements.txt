@@ -1,0 +1,8 @@
+matplotlib
+networkx
+numpy
+pandas
+scikit-learn
+torch
+# torch-geometric is intentionally not required:
+# the GCN is implemented with torch.sparse in task4_1_solution.py.
